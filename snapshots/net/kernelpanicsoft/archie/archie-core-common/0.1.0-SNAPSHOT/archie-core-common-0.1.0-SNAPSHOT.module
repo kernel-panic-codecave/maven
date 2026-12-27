@@ -1,0 +1,343 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.archie",
+    "module": "archie-core-common",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          }
+        },
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-cbor",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.1"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "me.shedaniel.cloth",
+          "module": "basic-math",
+          "version": {
+            "requires": "0.6.1"
+          }
+        },
+        {
+          "group": "me.shedaniel",
+          "module": "RoughlyEnoughItems-api",
+          "version": {
+            "requires": "16.0.788"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury",
+          "version": {
+            "requires": "13.0.8"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-resources-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-common-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-common-0.1.0-SNAPSHOT.jar",
+          "size": 3013148,
+          "sha512": "c54474babbd930e5bda2ccf3c3e67e45359cce98f0a3df10c474168a5e57f193c43c4ce1e6e2cb8b6001cf0921fc3a9863bf80c743f2b3eef626987c61e80692",
+          "sha256": "e114898bd2cd5aab8ab9dd4cf3a71e7b11b88bc14b38a1d68e16d5e04e3e5411",
+          "sha1": "362985de3e0f546747d854118cbc2785029ce186",
+          "md5": "275c475e40d47adcc68f409d292d1a3e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api",
+          "version": {
+            "requires": "5.11.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          }
+        },
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-cbor",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.1"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "me.shedaniel",
+          "module": "RoughlyEnoughItems-api",
+          "version": {
+            "requires": "16.0.788"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury",
+          "version": {
+            "requires": "13.0.8"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-resources-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-common-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-common-0.1.0-SNAPSHOT.jar",
+          "size": 3013148,
+          "sha512": "c54474babbd930e5bda2ccf3c3e67e45359cce98f0a3df10c474168a5e57f193c43c4ce1e6e2cb8b6001cf0921fc3a9863bf80c743f2b3eef626987c61e80692",
+          "sha256": "e114898bd2cd5aab8ab9dd4cf3a71e7b11b88bc14b38a1d68e16d5e04e3e5411",
+          "sha1": "362985de3e0f546747d854118cbc2785029ce186",
+          "md5": "275c475e40d47adcc68f409d292d1a3e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "archie-core-common-0.1.0-SNAPSHOT-sources.jar",
+          "url": "archie-core-common-0.1.0-SNAPSHOT-sources.jar",
+          "size": 762878,
+          "sha512": "952fc6e3425c31e960c7e1b7381efe8f9b416d025565517dee5114187ea116d89dead70b5aa3b5a7e51e764289ebee2d8fed145a556e8e5a0073cd394240a339",
+          "sha256": "a158b8879b0e23957423ccd5b5727db7b8220f8eb6df8ac0bdd97d6d5e83e774",
+          "sha1": "bb61fa49d535abfc49706fce26e03e6b96c04191",
+          "md5": "3da256feea68f60fb1786eff0abb394d"
+        }
+      ]
+    }
+  ]
+}

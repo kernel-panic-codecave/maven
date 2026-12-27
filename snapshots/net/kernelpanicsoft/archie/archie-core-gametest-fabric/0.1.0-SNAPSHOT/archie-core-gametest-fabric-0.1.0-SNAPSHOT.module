@@ -1,0 +1,312 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.archie",
+    "module": "archie-core-gametest-fabric",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-desktop",
+          "version": {
+            "requires": "1.7.1"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio-jvm",
+          "version": {
+            "requires": "3.9.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection-jvm",
+          "version": {
+            "requires": "1.4.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation-jvm",
+          "version": {
+            "requires": "1.8.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.6+1.21.1"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-fabric",
+          "version": {
+            "requires": "13.0.8"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-gametest-fabric-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-gametest-fabric-0.1.0-SNAPSHOT.jar",
+          "size": 483545,
+          "sha512": "476ebccb192aaf80f59aafdce7cd50cba3effac256d57566a4b2643c62997af38d9f6aac65f6ac35b2ded676a5dff1fd7d1f04eeed7308d69985091ffd05d1cc",
+          "sha256": "4674fda1f88027e353d35102ca32c6eebd012cbc514585c0ed67ca2d58ef5950",
+          "sha1": "64ec7d3ca77bcaf63e6d7612fcd3227b6e5f520f",
+          "md5": "c39e1a7d2d50a81cbf203b28d809daa8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api",
+          "version": {
+            "requires": "5.11.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-test",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-desktop",
+          "version": {
+            "requires": "1.7.1"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio-jvm",
+          "version": {
+            "requires": "3.9.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection-jvm",
+          "version": {
+            "requires": "1.4.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation-jvm",
+          "version": {
+            "requires": "1.8.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.6+1.21.1"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-fabric",
+          "version": {
+            "requires": "13.0.8"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-language-kotlin",
+          "version": {
+            "requires": "1.13.3+kotlin.2.1.21"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-resources-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-gametest-fabric-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-gametest-fabric-0.1.0-SNAPSHOT.jar",
+          "size": 483545,
+          "sha512": "476ebccb192aaf80f59aafdce7cd50cba3effac256d57566a4b2643c62997af38d9f6aac65f6ac35b2ded676a5dff1fd7d1f04eeed7308d69985091ffd05d1cc",
+          "sha256": "4674fda1f88027e353d35102ca32c6eebd012cbc514585c0ed67ca2d58ef5950",
+          "sha1": "64ec7d3ca77bcaf63e6d7612fcd3227b6e5f520f",
+          "md5": "c39e1a7d2d50a81cbf203b28d809daa8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "archie-core-gametest-fabric-0.1.0-SNAPSHOT-sources.jar",
+          "url": "archie-core-gametest-fabric-0.1.0-SNAPSHOT-sources.jar",
+          "size": 72371,
+          "sha512": "53bccb54f8cf07f046dee263451f3fd4fb73229fbaf4bc9fd7103eacf8d313abc7b38e9c2485fc5f9e5608e79bd142ea4439281ea8ff203203325becd4085ea0",
+          "sha256": "080b9ab7df69f9018b3e39d651b43eb3ba6a440e9caee9d575e933a385cc7b82",
+          "sha1": "e4ad81caedc8e5420660c6e067588aa352702fa9",
+          "md5": "4b0ec7ca9d4c634dc736aca211c1c092"
+        }
+      ]
+    }
+  ]
+}

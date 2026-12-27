@@ -1,0 +1,291 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.archie",
+    "module": "archie-core-datagen-fabric",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-desktop",
+          "version": {
+            "requires": "1.7.1"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio-jvm",
+          "version": {
+            "requires": "3.9.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection-jvm",
+          "version": {
+            "requires": "1.4.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation-jvm",
+          "version": {
+            "requires": "1.8.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.6+1.21.1"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-fabric",
+          "version": {
+            "requires": "13.0.8"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-datagen-fabric-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-datagen-fabric-0.1.0-SNAPSHOT.jar",
+          "size": 346888,
+          "sha512": "240389e2942cd88bf26b0297a562538a358b49c33b6dc7b9c6c205364d8f3fe1d3a52810414007778a8ee85ff9e75b2f3e0d734cc21e632b3fd559cb5f1dbdf0",
+          "sha256": "120854ebc1d3716271dc7dcdfc84aca00052041ecd7b86b4ad22681a0db4b20c",
+          "sha1": "31570cc4695d09770dfc2a17d4034ef940460b58",
+          "md5": "4d5000935b8ccb2c81c83b0abdbe10ed"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api",
+          "version": {
+            "requires": "5.11.4"
+          }
+        },
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-desktop",
+          "version": {
+            "requires": "1.7.1"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio-jvm",
+          "version": {
+            "requires": "3.9.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection-jvm",
+          "version": {
+            "requires": "1.4.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation-jvm",
+          "version": {
+            "requires": "1.8.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.6+1.21.1"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-fabric",
+          "version": {
+            "requires": "13.0.8"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-language-kotlin",
+          "version": {
+            "requires": "1.13.3+kotlin.2.1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-datagen-fabric-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-datagen-fabric-0.1.0-SNAPSHOT.jar",
+          "size": 346888,
+          "sha512": "240389e2942cd88bf26b0297a562538a358b49c33b6dc7b9c6c205364d8f3fe1d3a52810414007778a8ee85ff9e75b2f3e0d734cc21e632b3fd559cb5f1dbdf0",
+          "sha256": "120854ebc1d3716271dc7dcdfc84aca00052041ecd7b86b4ad22681a0db4b20c",
+          "sha1": "31570cc4695d09770dfc2a17d4034ef940460b58",
+          "md5": "4d5000935b8ccb2c81c83b0abdbe10ed"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "archie-core-datagen-fabric-0.1.0-SNAPSHOT-sources.jar",
+          "url": "archie-core-datagen-fabric-0.1.0-SNAPSHOT-sources.jar",
+          "size": 81760,
+          "sha512": "5e7a949344b463e58fdaa15c07766a72c86a6f544c683c1cfbcd2a1052ce2808b506904d6b0a113e35f5212d07923f1b65cb7d95c24bcfa298fb2b2031e398b2",
+          "sha256": "a37adf51f5d1b5395944bfd1d672f258d362cdd4a3168e51f696b61ba1b9893c",
+          "sha1": "e991939a072eb5e9addf8d1dd399be6b5c800ee7",
+          "md5": "9071b9a414826a25f184b1efdd721a86"
+        }
+      ]
+    }
+  ]
+}

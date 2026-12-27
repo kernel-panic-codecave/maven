@@ -1,0 +1,605 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.archie",
+    "module": "archie-core-gametest-neoforge",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-test-jvm",
+          "version": {
+            "requires": "1.8.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-desktop",
+          "version": {
+            "requires": "1.7.1"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio-jvm",
+          "version": {
+            "requires": "3.9.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains",
+          "module": "annotations",
+          "version": {
+            "requires": "23.0.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection-jvm",
+          "version": {
+            "requires": "1.4.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation-jvm",
+          "version": {
+            "requires": "1.8.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ]
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-neoforge",
+          "version": {
+            "requires": "13.0.8"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-gametest-neoforge-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-gametest-neoforge-0.1.0-SNAPSHOT.jar",
+          "size": 488574,
+          "sha512": "4e2cd70bd8a451d20009eae6c2b1accd10803221ecdeb9141e60dbda999ada35494a0397cb5bd18efd76d298e6b1c270b8fbdbeef97464ad4bf2a785b5c92cd5",
+          "sha256": "256c071cfbdb9caa2e72b5ad18f1c481be70b7c3536034f52c199650efc809df",
+          "sha1": "1338d2936db848378b9993d67deafc6830f0e440",
+          "md5": "fc64ba67f673660647351caceae22de3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.nyon",
+          "module": "KotlinLangForge",
+          "version": {
+            "requires": "2.11.1-k2.2.21-3.0+neoforge"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ]
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api",
+          "version": {
+            "requires": "5.11.4"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-test",
+          "version": {
+            "requires": "1.8.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ]
+        },
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-test-jvm",
+          "version": {
+            "requires": "1.8.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-desktop",
+          "version": {
+            "requires": "1.7.1"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio-jvm",
+          "version": {
+            "requires": "3.9.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains",
+          "module": "annotations",
+          "version": {
+            "requires": "23.0.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection-jvm",
+          "version": {
+            "requires": "1.4.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation-jvm",
+          "version": {
+            "requires": "1.8.0"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ],
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ]
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-neoforge",
+          "version": {
+            "requires": "13.0.8"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ]
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-neoforge-1.21",
+          "version": {
+            "requires": "0.0.5"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            },
+            {
+              "group": "curse.maven",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "me.shedaniel.cloth",
+          "module": "cloth-config-neoforge",
+          "version": {
+            "requires": "15.0.140"
+          },
+          "excludes": [
+            {
+              "group": "thedarkcolour",
+              "module": "kotlinforforge-neoforge"
+            },
+            {
+              "group": "remapped.thedarkcolour",
+              "module": "kotlinforforge-neoforge-1d1bcbf2"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-gametest-neoforge-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-gametest-neoforge-0.1.0-SNAPSHOT.jar",
+          "size": 488574,
+          "sha512": "4e2cd70bd8a451d20009eae6c2b1accd10803221ecdeb9141e60dbda999ada35494a0397cb5bd18efd76d298e6b1c270b8fbdbeef97464ad4bf2a785b5c92cd5",
+          "sha256": "256c071cfbdb9caa2e72b5ad18f1c481be70b7c3536034f52c199650efc809df",
+          "sha1": "1338d2936db848378b9993d67deafc6830f0e440",
+          "md5": "fc64ba67f673660647351caceae22de3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "archie-core-gametest-neoforge-0.1.0-SNAPSHOT-sources.jar",
+          "url": "archie-core-gametest-neoforge-0.1.0-SNAPSHOT-sources.jar",
+          "size": 73629,
+          "sha512": "1154ea4685e026ac29f64a4876d2e256895b6fb9f681f383b177e53a3754966edc78f680a2b09eb8c2e897576e38daef8642234e8ba24c61c8408e97180e5fc6",
+          "sha256": "d11f3cc02cda2a560579ff70586eaf22e376caa00a219b0469c6ebd2b321eb15",
+          "sha1": "213c1d468d9ff441e6a623967bc38f3840665d3e",
+          "md5": "4187b567178c21f41416ae1932768aae"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>net.kernelpanicsoft.archie.archie-plugin</groupId>
+  <artifactId>net.kernelpanicsoft.archie.archie-plugin.gradle.plugin</artifactId>
+  <version>1.0.4-SNAPSHOT</version>
+  <packaging>pom</packaging>
+  <name>Archie gradle plugin</name>
+  <description>A gradle plugin for my mods</description>
+  <dependencies>
+    <dependency>
+      <groupId>net.kernelpanicsoft.archie</groupId>
+      <artifactId>archie-plugin</artifactId>
+      <version>1.0.4-SNAPSHOT</version>
+    </dependency>
+  </dependencies>
+</project>

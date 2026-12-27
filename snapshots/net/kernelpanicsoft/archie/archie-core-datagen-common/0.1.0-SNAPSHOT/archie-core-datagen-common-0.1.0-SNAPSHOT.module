@@ -1,0 +1,310 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.archie",
+    "module": "archie-core-datagen-common",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          }
+        },
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-cbor",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "me.shedaniel.cloth",
+          "module": "basic-math",
+          "version": {
+            "requires": "0.6.1"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury",
+          "version": {
+            "requires": "13.0.8"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-resources-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-datagen-common-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-datagen-common-0.1.0-SNAPSHOT.jar",
+          "size": 335050,
+          "sha512": "d2f1eee0687502f8aae4005112253f7aad3b55d6bbaef207f4781c52cbbb0e8cff1eeba43e9781cfd97c7b677772ef5b1ac7b1bcbd8a25381b5784a8cc761395",
+          "sha256": "88ccce8f2962c6f4f479377ee86d6d46a2377cfc3a51169ae34414402aec1b61",
+          "sha1": "a0af8bf2236fdafde8c52f21a86b0ab0d221b0c7",
+          "md5": "c55ff2f86bebf4ab5cebd11d3ae7c8f1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api",
+          "version": {
+            "requires": "5.11.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          }
+        },
+        {
+          "group": "net.benwoodworth.knbt",
+          "module": "knbt-jvm",
+          "version": {
+            "requires": "0.11.4"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "net.peanuuutz.tomlkt",
+          "module": "tomlkt-jvm",
+          "version": {
+            "requires": "0.3.7"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "io.github.xn32",
+          "module": "json5k-jvm",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-cbor",
+          "version": {
+            "requires": "[1.8.0,)",
+            "prefers": "1.9.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury",
+          "version": {
+            "requires": "13.0.8"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        },
+        {
+          "group": "earth.terrarium.common_storage_lib",
+          "module": "common-storage-lib-resources-common-1.21",
+          "version": {
+            "requires": "0.0.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-core-datagen-common-0.1.0-SNAPSHOT.jar",
+          "url": "archie-core-datagen-common-0.1.0-SNAPSHOT.jar",
+          "size": 335050,
+          "sha512": "d2f1eee0687502f8aae4005112253f7aad3b55d6bbaef207f4781c52cbbb0e8cff1eeba43e9781cfd97c7b677772ef5b1ac7b1bcbd8a25381b5784a8cc761395",
+          "sha256": "88ccce8f2962c6f4f479377ee86d6d46a2377cfc3a51169ae34414402aec1b61",
+          "sha1": "a0af8bf2236fdafde8c52f21a86b0ab0d221b0c7",
+          "md5": "c55ff2f86bebf4ab5cebd11d3ae7c8f1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "archie-core-datagen-common-0.1.0-SNAPSHOT-sources.jar",
+          "url": "archie-core-datagen-common-0.1.0-SNAPSHOT-sources.jar",
+          "size": 75605,
+          "sha512": "4defad034f37c7a39bf38c339f71b5f0b7cdb7afd387dbe0fe1eaf1a0da1960a89873067e74f9c2e34a42af5ca77f702d750764785cda49cb9016798e374f13c",
+          "sha256": "7a0f721c768c8604621f85ec3196fd3f41d3ab95efe43ad305804f782e9639db",
+          "sha1": "4a5a732caf8cfb78203ae6f07bee46f1cef44a93",
+          "md5": "768b75fec06444bae4bb4fc7f925ff07"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.archie",
+    "module": "archie-plugin",
+    "version": "1.0.6-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "archie-plugin-1.0.6-SNAPSHOT.jar",
+          "url": "archie-plugin-1.0.6-SNAPSHOT.jar",
+          "size": 57843,
+          "sha512": "4faaeabb93b951c61d517ec79d7bf4c967ddc13f417809661e84a2f077b59bd997dbb512dd96782bfe02af7d57fc862933c6c262e4d9554e2b675567fbcbef23",
+          "sha256": "36b6758c834726ca4d00e334fa745c0e3285b6e2aebd2eae9f0147ad90c59bff",
+          "sha1": "82eca25aa5b5b28838b529f8bae1c58ec51359f2",
+          "md5": "e5e33d8ce323458a93e55628a3e5c84d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-script-runtime"
+        },
+        {
+          "group": "org.jetbrains.kotlin.jvm",
+          "module": "org.jetbrains.kotlin.jvm.gradle.plugin",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "architectury-plugin",
+          "module": "architectury-plugin.gradle.plugin",
+          "version": {
+            "requires": "[3.4, 3.5["
+          }
+        },
+        {
+          "group": "dev.architectury.loom",
+          "module": "dev.architectury.loom.gradle.plugin",
+          "version": {
+            "requires": "[1.7, 1.8["
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-script-runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "archie-plugin-1.0.6-SNAPSHOT.jar",
+          "url": "archie-plugin-1.0.6-SNAPSHOT.jar",
+          "size": 57843,
+          "sha512": "4faaeabb93b951c61d517ec79d7bf4c967ddc13f417809661e84a2f077b59bd997dbb512dd96782bfe02af7d57fc862933c6c262e4d9554e2b675567fbcbef23",
+          "sha256": "36b6758c834726ca4d00e334fa745c0e3285b6e2aebd2eae9f0147ad90c59bff",
+          "sha1": "82eca25aa5b5b28838b529f8bae1c58ec51359f2",
+          "md5": "e5e33d8ce323458a93e55628a3e5c84d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "archie-plugin-1.0.6-SNAPSHOT-javadoc.jar",
+          "url": "archie-plugin-1.0.6-SNAPSHOT-javadoc.jar",
+          "size": 261,
+          "sha512": "25e1f517aaf2f9fbe51b747cb7ec18085989423e9ad0d5ccf49a700dcddc352843c5a4f2105cb4f8668fc3b9f901c037569b4e21f31eb036b7d7b94725b5e24d",
+          "sha256": "c9db9eaa49d53a40bdd738ea8c303c0afa6ecc45e596695fecb7f358d4c29f02",
+          "sha1": "610e74c203f217d11fa75cb74527126e5e7b6605",
+          "md5": "02751fb617ae51ebb70c28193a9a682d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "archie-plugin-1.0.6-SNAPSHOT-sources.jar",
+          "url": "archie-plugin-1.0.6-SNAPSHOT-sources.jar",
+          "size": 6406,
+          "sha512": "81517c6bce55806cc532b7e62856bec349793cb95f030fa674ddfb2b20cec18d2e56be6f3aa8d1fde53f9d6d829d36f2b0f820de19cfb387e36bec2d2d6e4b12",
+          "sha256": "57e132b75b27d27cb5d30a96137b4073f53b959ccf4a4275ee5ebc50b4285368",
+          "sha1": "112bb80ae9f84af403ab1375c02e1c8ae4571fb3",
+          "md5": "006fcd9f9eb8720c9825144a7d344822"
+        }
+      ]
+    }
+  ]
+}
