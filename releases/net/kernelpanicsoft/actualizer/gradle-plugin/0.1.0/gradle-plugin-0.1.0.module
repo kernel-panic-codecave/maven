@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.actualizer",
+    "module": "gradle-plugin",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gradle-plugin-0.1.0.jar",
+          "url": "gradle-plugin-0.1.0.jar",
+          "size": 77935,
+          "sha512": "4658edc49592183849eb8b334f02b385d51f389dafd547624c4007a07b87a4bd78ea02e261e7cfc6577dbc64f2576a8b730457bff49fe76472e8cac8be58e770",
+          "sha256": "68114cec7403c54a96b8a474ec74aa3f44857379bd678b933fa840fdb0da79f5",
+          "sha1": "94a15f927349f31a9b20a6208d755f944015e473",
+          "md5": "8df8e57e05ecc2babc8d805010c549d0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gradle-plugin-0.1.0.jar",
+          "url": "gradle-plugin-0.1.0.jar",
+          "size": 77935,
+          "sha512": "4658edc49592183849eb8b334f02b385d51f389dafd547624c4007a07b87a4bd78ea02e261e7cfc6577dbc64f2576a8b730457bff49fe76472e8cac8be58e770",
+          "sha256": "68114cec7403c54a96b8a474ec74aa3f44857379bd678b933fa840fdb0da79f5",
+          "sha1": "94a15f927349f31a9b20a6208d755f944015e473",
+          "md5": "8df8e57e05ecc2babc8d805010c549d0"
+        }
+      ]
+    }
+  ]
+}

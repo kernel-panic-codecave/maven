@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.actualizer",
+    "module": "compiler-plugin",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compiler-plugin-0.1.0.jar",
+          "url": "compiler-plugin-0.1.0.jar",
+          "size": 17758,
+          "sha512": "baab4ed430391934c4b7007038773c75507a9ddd1f409f82a36e378914e59653a179b4f853f69190b575b4b1d60c95aec5a02b9c5ea5f58b6a0541eec9f584e2",
+          "sha256": "a9b81bf07eea322cf29624b3d1122e469c59c794be199ea53a0fb483e17d4017",
+          "sha1": "72d73b911cc8d5557956d87f7a8bd71110fcd86f",
+          "md5": "f010c7285ec1dd038ca51be1a97c7408"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compiler-plugin-0.1.0.jar",
+          "url": "compiler-plugin-0.1.0.jar",
+          "size": 17758,
+          "sha512": "baab4ed430391934c4b7007038773c75507a9ddd1f409f82a36e378914e59653a179b4f853f69190b575b4b1d60c95aec5a02b9c5ea5f58b6a0541eec9f584e2",
+          "sha256": "a9b81bf07eea322cf29624b3d1122e469c59c794be199ea53a0fb483e17d4017",
+          "sha1": "72d73b911cc8d5557956d87f7a8bd71110fcd86f",
+          "md5": "f010c7285ec1dd038ca51be1a97c7408"
+        }
+      ]
+    }
+  ]
+}
