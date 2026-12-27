@@ -9,4 +9,10 @@ repositories {
 }
 ```
 
-To add packages: `./gradlew publishToMavenLocal` in their project, then `./publish.sh net/kernelpanicsoft/<name>` here, commit and push.
+To add packages, run `./gradlew publishToMavenLocal` in their project, then here:
+
+```bash
+./publish.sh --push net/kernelpanicsoft/<name>
+```
+
+A snapshot replaces the one before it; a release is never replaced. GitHub Pages holds up to about 1 GB, and the script warns well before that and stops short of it.
