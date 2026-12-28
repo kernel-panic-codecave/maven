@@ -1,0 +1,353 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.astronautics",
+    "module": "astronautics-neoforge",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "space.kscience",
+          "module": "kmath-core-jvm",
+          "version": {
+            "requires": "0.6.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "space.kscience",
+          "module": "attributes-kt-jvm",
+          "version": {
+            "requires": "0.4.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "space.kscience",
+          "module": "kmath-memory-jvm",
+          "version": {
+            "requires": "0.6.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-lmdb",
+          "version": {
+            "requires": "3.3.3"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "io.airlift",
+          "module": "aircompressor",
+          "version": {
+            "requires": "0.27"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "astronautics-neoforge-0.1.0-SNAPSHOT.jar",
+          "url": "astronautics-neoforge-0.1.0-SNAPSHOT.jar",
+          "size": 53411763,
+          "sha512": "2a0d2ce9e11d942e1503dd9911ba87e376ed6b22f177087e8c65899bf715a3508ad835c2b0c80a721353654fbee03484142ab35038f580cfc280cd83f74d1274",
+          "sha256": "893d62d0eef013f313b91048525b6e5a654904bc677fd7ea3a30ae6a04253466",
+          "sha1": "979fad4edc55ef1d1e8c6fe7a7cc29943841ee82",
+          "md5": "ac5d8789d91eeb16f66c638901a34012"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.nyon",
+          "module": "KotlinLangForge",
+          "version": {
+            "requires": "2.14.1-k2.4.20-3.0+neoforge"
+          }
+        },
+        {
+          "group": "net.kernelpanicsoft.astronautics",
+          "module": "physics-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "space.kscience",
+          "module": "kmath-core-jvm",
+          "version": {
+            "requires": "0.6.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "space.kscience",
+          "module": "attributes-kt-jvm",
+          "version": {
+            "requires": "0.4.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "space.kscience",
+          "module": "kmath-memory-jvm",
+          "version": {
+            "requires": "0.6.0"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-lmdb",
+          "version": {
+            "requires": "3.3.3"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "io.airlift",
+          "module": "aircompressor",
+          "version": {
+            "requires": "0.27"
+          },
+          "attributes": {
+            "patchedFMLModType": true
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        },
+        {
+          "group": "net.kernelpanicsoft.archie",
+          "module": "archie-core-neoforge",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "dev.nyon",
+              "module": "KotlinLangForge"
+            },
+            {
+              "group": "org.junit.jupiter",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.simibubi.create",
+          "module": "create-1.21.1",
+          "version": {
+            "requires": "6.0.10-280"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ],
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "create-1.21.1",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "slim"
+            }
+          }
+        },
+        {
+          "group": "net.createmod.ponder",
+          "module": "ponder-neoforge",
+          "version": {
+            "requires": "1.0.82+mc1.21.1"
+          }
+        },
+        {
+          "group": "com.tterrag.registrate",
+          "module": "Registrate",
+          "version": {
+            "requires": "MC1.21-1.3.0+67"
+          }
+        },
+        {
+          "group": "dev.ryanhcode.sable",
+          "module": "sable-neoforge-1.21.1",
+          "version": {
+            "requires": "2.0.6"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "dev.ryanhcode.sable-companion",
+          "module": "sable-companion-common-1.21.1",
+          "version": {
+            "requires": "1.6.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "foundry.veil",
+          "module": "veil-neoforge-1.21.1",
+          "version": {
+            "requires": "4.3.2"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "dev.simulated_team.simulated",
+          "module": "simulated-neoforge-1.21.1",
+          "version": {
+            "requires": "1.3.1"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "dev.engine-room.flywheel",
+          "module": "flywheel-neoforge-1.21.1",
+          "version": {
+            "requires": "1.0.6"
+          }
+        },
+        {
+          "group": "dev.ryanhcode.sable",
+          "module": "sable-sable_rapier-1.21.1",
+          "version": {
+            "requires": "2.0.6"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "dev.eriksonn.aeronautics",
+          "module": "aeronautics-neoforge-1.21.1",
+          "version": {
+            "requires": "1.3.1"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "astronautics-neoforge-0.1.0-SNAPSHOT.jar",
+          "url": "astronautics-neoforge-0.1.0-SNAPSHOT.jar",
+          "size": 53411763,
+          "sha512": "2a0d2ce9e11d942e1503dd9911ba87e376ed6b22f177087e8c65899bf715a3508ad835c2b0c80a721353654fbee03484142ab35038f580cfc280cd83f74d1274",
+          "sha256": "893d62d0eef013f313b91048525b6e5a654904bc677fd7ea3a30ae6a04253466",
+          "sha1": "979fad4edc55ef1d1e8c6fe7a7cc29943841ee82",
+          "md5": "ac5d8789d91eeb16f66c638901a34012"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "astronautics-neoforge-0.1.0-SNAPSHOT-sources.jar",
+          "url": "astronautics-neoforge-0.1.0-SNAPSHOT-sources.jar",
+          "size": 1044418,
+          "sha512": "1bfaa2b8ae13e2f03158505c3e7dc024bf1e1edc8049300f39d48f87350ce04e4d030b7f116f89538eb808f9bf4d32deb6c376e4793f1a9096d907f0e9bd8a35",
+          "sha256": "56320a1d68b041fb905cc6308b06372d7b765a75a05b01f21f2707d84b3ab874",
+          "sha1": "3b62a7369ffdb0d18bd611f7c3adb8e588334744",
+          "md5": "bd900537685c3109c773ec18edf32105"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.kernelpanicsoft.astronautics",
+    "module": "physics-core",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "space.kscience",
+          "module": "kmath-core",
+          "version": {
+            "requires": "0.6.0"
+          }
+        },
+        {
+          "group": "space.kscience",
+          "module": "kmath-memory",
+          "version": {
+            "requires": "0.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "physics-core-0.1.0-SNAPSHOT.jar",
+          "url": "physics-core-0.1.0-SNAPSHOT.jar",
+          "size": 636447,
+          "sha512": "d1fb90e8ccedabae625a8d8ed44d5e0a5bf8fc807698f4e55f134cefe1e5f78662ec8352dce10975cfc87976d03fa935628133249d4cd635b409cbb3c17ea7e6",
+          "sha256": "d2a6fe523964aea5e86aa485852d20e9d98edf45e738f56d950b8f5557e4df00",
+          "sha1": "0e0b8c2330e618730cde461ba418972d9f891bb7",
+          "md5": "1a8b7b77c3b2b453b7df87cbdd7fc97b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "space.kscience",
+          "module": "kmath-core",
+          "version": {
+            "requires": "0.6.0"
+          }
+        },
+        {
+          "group": "space.kscience",
+          "module": "kmath-memory",
+          "version": {
+            "requires": "0.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "physics-core-0.1.0-SNAPSHOT.jar",
+          "url": "physics-core-0.1.0-SNAPSHOT.jar",
+          "size": 636447,
+          "sha512": "d1fb90e8ccedabae625a8d8ed44d5e0a5bf8fc807698f4e55f134cefe1e5f78662ec8352dce10975cfc87976d03fa935628133249d4cd635b409cbb3c17ea7e6",
+          "sha256": "d2a6fe523964aea5e86aa485852d20e9d98edf45e738f56d950b8f5557e4df00",
+          "sha1": "0e0b8c2330e618730cde461ba418972d9f891bb7",
+          "md5": "1a8b7b77c3b2b453b7df87cbdd7fc97b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "physics-core-0.1.0-SNAPSHOT-sources.jar",
+          "url": "physics-core-0.1.0-SNAPSHOT-sources.jar",
+          "size": 181179,
+          "sha512": "554716f0d74b858ad2b1ae9a7014b4e71479f41ba82432dc0e5a86b6add8e8ddd2cc7010984d3fcb5e96820a38d50473f41c2ed01c448cd93901158e67365c8c",
+          "sha256": "d5046c179cecab79ff030dda3de54cda13c759f99e7d1ff23c2252f6ef761869",
+          "sha1": "8e3776e8caf0ac221b0dd7f1a6fab8c1d40b96a5",
+          "md5": "75e9a3e7f4e64e2c29f1245e5e55722a"
+        }
+      ]
+    }
+  ]
+}
